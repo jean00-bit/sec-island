@@ -1109,7 +1109,7 @@ fn nav_item(p: &mut Painter, r: RectF, look: Look, on: bool, colour: Rgba, glyph
     p.text(name, RectF { x: r.x + 44.0, w: r.w - 50.0, ..r }, &st);
 }
 
-/// The identity's symbol: the island opening.
+/// The identity's symbol: the island, holding a notification.
 const MARK: &str = include_str!("../../res/sec-island-mark.svg");
 
 /// Whether a drag step is written as it happens: the island's own sizes, so it
