@@ -197,12 +197,12 @@ fn add(dir: &Path) -> Result<()> {
 }
 
 /// Gives the exe in `dir` its identity; it counts from its next start on.
-/// `ask`: an administrator may be asked for.
-pub fn register(dir: &Path, ask: bool) -> Outcome {
+/// May ask for an administrator.
+fn register(dir: &Path) -> Outcome {
     if crate::store::STORE || registered().iter().any(|p| is_current(p, dir)) {
         return Outcome::Done;
     }
-    give(dir, ask)
+    give(dir)
 }
 
 /// For the running app at `exe`, which has no identity. Being registered
@@ -214,18 +214,17 @@ pub fn set_up(exe: &Path) -> Outcome {
     }
     let dir = exe.parent().unwrap_or(exe);
     match super::install::become_app(exe) {
-        Ok(true) => register(dir, true),
-        Ok(false) => give(dir, true),
+        Ok(true) => register(dir),
+        Ok(false) => give(dir),
         Err(e) => Outcome::Failed(e),
     }
 }
 
-fn give(dir: &Path, ask: bool) -> Outcome {
+fn give(dir: &Path) -> Outcome {
     if !trusted() {
-        match ask.then(|| as_admin(super::TRUST)) {
-            Some(Outcome::Done) => {}
-            Some(other) => return other,
-            None => return Outcome::Declined,
+        match as_admin(super::TRUST) {
+            Outcome::Done => {}
+            other => return other,
         }
     }
     match add(dir) {
@@ -234,26 +233,6 @@ fn give(dir: &Path, ask: bool) -> Outcome {
             log::debug(&format!("identity: {e}"));
             Outcome::Failed(e.message().to_string())
         }
-    }
-}
-
-/// After an update: the package as the new version has it, if there is one.
-pub fn refresh(dir: &Path) {
-    if !registered().is_empty() {
-        register(dir, false);
-    }
-}
-
-/// Takes it all back. The certificate stays if the administrator says No.
-pub fn unregister() {
-    for p in registered() {
-        let gone = p.Id().and_then(|i| i.FullName()).and_then(|n| PackageManager::new()?.RemovePackageAsync(&n)?.join());
-        if let Err(e) = gone {
-            log::debug(&format!("identity: {e}"));
-        }
-    }
-    if trusted() {
-        as_admin(super::UNTRUST);
     }
 }
 

@@ -213,7 +213,6 @@ Install	Установить
 Install and restart	Установить и перезапустить
 Install update	Установить обновление
 Installed apps	Установленные приложения
-Installing. Windows asks for your permission for notifications…	Установка. Windows запросит разрешение на уведомления…
 Installing…	Установка…
 Into Word it needs Office or LibreOffice	Для Word нужен Office или LibreOffice
 Into another format	В другой формат
@@ -331,9 +330,7 @@ Nothing on this day	В этот день ничего нет
 Nothing playing	Ничего не воспроизводится
 Notification access is off	Доступ к уведомлениям выключен
 Notifications	Уведомления
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	Уведомления не настроены: {}. Это можно сделать позже на вкладке «Уведомления».
 Notifications couldn't be set up: {}	Не удалось настроить уведомления: {}
-Notifications in the island	Уведомления на острове
 Notifications need your permission	Для уведомлений нужно ваше разрешение
 Notifications: not set up yet: see the Notifications tab	Уведомления: еще не настроены, см. вкладку «Уведомления»
 Notifications: set up	Уведомления: настроены
@@ -412,7 +409,7 @@ Remote Desktop	Удаленный рабочий стол
 Remove	Удалить
 Remove Sec Island	Удалить Sec Island
 Remove Sec Island from this PC?	Удалить Sec Island с этого компьютера?
-Removing. Windows may ask for your permission…	Удаление. Windows может запросить разрешение…
+Removing…	Удаление…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Наведите указатель на остров вверху экрана, чтобы открыть его. Он запускается вместе с Windows; это и все остальное настраивается в его параметрах.
 Restart	Перезапустить
 Right	Справа
@@ -591,7 +588,6 @@ Windows	Windows
 Windows Security	Безопасность Windows
 Windows Update	Центр обновления Windows
 Windows accent colour	Акцентный цвет Windows
-Windows asks for your permission once	Windows запросит разрешение один раз
 Windows asks once; Sec Island then restarts	Windows спросит один раз, затем Sec Island перезапустится
 Windows behind don't show through; music colours still do	Окна позади не просвечивают, а цвета музыки — да
 Windows can't read that picture	Windows не удается прочитать это изображение
@@ -629,7 +625,6 @@ admin	админ
 min	мин
 not on this PC yet	пока нет на этом компьютере
 now	сейчас
-permission wasn't given	разрешение не получено
 there is no app to update	нет приложения для обновления
 under 1 min	менее 1 мин
 {} PDFs	PDF: {}

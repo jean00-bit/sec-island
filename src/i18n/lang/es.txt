@@ -213,7 +213,6 @@ Install	Instalar
 Install and restart	Instalar y reiniciar
 Install update	Instalar actualización
 Installed apps	Aplicaciones instaladas
-Installing. Windows asks for your permission for notifications…	Instalando. Windows te pide permiso para las notificaciones…
 Installing…	Instalando…
 Into Word it needs Office or LibreOffice	A Word necesita Office o LibreOffice
 Into another format	A otro formato
@@ -331,9 +330,7 @@ Nothing on this day	Nada este día
 Nothing playing	No suena nada
 Notification access is off	El acceso a notificaciones está desactivado
 Notifications	Notificaciones
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	Las notificaciones no están configuradas: {}. Puedes hacerlo más tarde en la pestaña Notificaciones.
 Notifications couldn't be set up: {}	No se pudieron configurar las notificaciones: {}
-Notifications in the island	Notificaciones en la isla
 Notifications need your permission	Las notificaciones necesitan tu permiso
 Notifications: not set up yet: see the Notifications tab	Notificaciones: aún sin configurar: consulta la pestaña Notificaciones
 Notifications: set up	Notificaciones: configuradas
@@ -412,7 +409,7 @@ Remote Desktop	Escritorio remoto
 Remove	Quitar
 Remove Sec Island	Quitar Sec Island
 Remove Sec Island from this PC?	¿Quitar Sec Island de este PC?
-Removing. Windows may ask for your permission…	Quitando. Windows puede pedirte permiso…
+Removing…	Quitando…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Deja el puntero sobre la isla en la parte superior de la pantalla para abrirla. Se inicia con Windows; eso y todo lo demás está en su Configuración.
 Restart	Reiniciar
 Right	Derecha
@@ -591,7 +588,6 @@ Windows	Windows
 Windows Security	Seguridad de Windows
 Windows Update	Windows Update
 Windows accent colour	Color de énfasis de Windows
-Windows asks for your permission once	Windows te pide permiso una vez
 Windows asks once; Sec Island then restarts	Windows pregunta una vez; luego Sec Island se reinicia
 Windows behind don't show through; music colours still do	Las ventanas de detrás no se transparentan; los colores de la música sí
 Windows can't read that picture	Windows no puede leer esa imagen
@@ -629,7 +625,6 @@ admin	admin
 min	min
 not on this PC yet	aún no está en este PC
 now	ahora
-permission wasn't given	no se concedió el permiso
 there is no app to update	no hay ninguna aplicación que actualizar
 under 1 min	menos de 1 min
 {} PDFs	{} PDF

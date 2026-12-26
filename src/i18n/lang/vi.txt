@@ -214,7 +214,6 @@ Install	Cài đặt
 Install and restart	Cài đặt và khởi động lại
 Install update	Cài đặt bản cập nhật
 Installed apps	Ứng dụng đã cài đặt
-Installing. Windows asks for your permission for notifications…	Đang cài đặt. Windows sẽ xin phép bạn cho thông báo…
 Installing…	Đang cài đặt…
 Into Word it needs Office or LibreOffice	Để chuyển sang Word cần có Office hoặc LibreOffice
 Into another format	Sang định dạng khác
@@ -333,9 +332,7 @@ Nothing on this day	Không có gì trong ngày này
 Nothing playing	Không có gì đang phát
 Notification access is off	Quyền truy cập thông báo đang tắt
 Notifications	Thông báo
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	Thông báo chưa được thiết lập: {}. Bạn có thể làm sau trong tab Thông báo.
 Notifications couldn't be set up: {}	Không thể thiết lập thông báo: {}
-Notifications in the island	Thông báo trong island
 Notifications need your permission	Thông báo cần được bạn cho phép
 Notifications: not set up yet: see the Notifications tab	Thông báo: chưa thiết lập: xem tab Thông báo
 Notifications: set up	Thông báo: đã thiết lập
@@ -414,7 +411,7 @@ Remote Desktop	Máy tính từ xa
 Remove	Gỡ
 Remove Sec Island	Gỡ Sec Island
 Remove Sec Island from this PC?	Gỡ Sec Island khỏi máy này?
-Removing. Windows may ask for your permission…	Đang gỡ. Windows có thể xin phép bạn…
+Removing…	Đang gỡ bỏ…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Đặt con trỏ lên island ở đầu màn hình để mở nó. Nó chạy cùng Windows; điều đó và mọi thứ khác đều nằm trong Cài đặt của nó.
 Restart	Khởi động lại
 Right	Phải
@@ -598,7 +595,6 @@ Windows	Windows
 Windows Security	Bảo mật Windows
 Windows Update	Windows Update
 Windows accent colour	Màu nhấn của Windows
-Windows asks for your permission once	Windows chỉ xin phép bạn một lần
 Windows asks once; Sec Island then restarts	Windows hỏi một lần; sau đó Sec Island khởi động lại
 Windows behind don't show through; music colours still do	Ẩn các cửa sổ phía sau nhưng vẫn giữ màu theo nhạc
 Windows can't read that picture	Windows không đọc được ảnh đó
@@ -639,7 +635,6 @@ admin	quản trị
 min	phút
 not on this PC yet	chưa có trên máy này
 now	bây giờ
-permission wasn't given	chưa được cấp quyền
 there is no app to update	không có ứng dụng để cập nhật
 under 1 min	dưới 1 phút
 {} PDFs	{} PDF

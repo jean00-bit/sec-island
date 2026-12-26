@@ -227,7 +227,6 @@ Install	התקן
 Install and restart	התקן והפעל מחדש
 Install update	התקן עדכון
 Installed apps	יישומים מותקנים
-Installing. Windows asks for your permission for notifications…	מתקין. Windows מבקש את הרשאתך להודעות…
 Installing…	מתקין…
 Into Word it needs Office or LibreOffice	להמרה ל-Word נדרש Office או LibreOffice
 Into another format	לפורמט אחר
@@ -365,9 +364,7 @@ Nothing playing	שום דבר לא מתנגן
 Nothing to do	אין מה לעשות
 Notification access is off	הגישה להודעות כבויה
 Notifications	הודעות
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	ההודעות לא הוגדרו: {}. אפשר לעשות זאת מאוחר יותר בכרטיסיית ההודעות.
 Notifications couldn't be set up: {}	לא ניתן היה להגדיר הודעות: {}
-Notifications in the island	הודעות באי
 Notifications need your permission	ההודעות זקוקות להרשאתך
 Notifications: not set up yet: see the Notifications tab	הודעות: עדיין לא הוגדרו: ראה את כרטיסיית ההודעות
 Notifications: set up	הודעות: הוגדרו
@@ -461,7 +458,7 @@ Remote Desktop	שולחן עבודה מרוחק
 Remove	הסר
 Remove Sec Island	הסר את Sec Island
 Remove Sec Island from this PC?	להסיר את Sec Island ממחשב זה?
-Removing. Windows may ask for your permission…	מסיר. ייתכן ש-Windows יבקש את הרשאתך…
+Removing…	מסיר…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	השאר את המצביע על האי בראש המסך כדי לפתוח אותו. הוא מופעל עם Windows; את זה ואת כל השאר אפשר לשנות בהגדרות שלו.
 Restart	הפעל מחדש
 Right	ימין
@@ -665,7 +662,6 @@ Windows	Windows
 Windows Security	אבטחת Windows
 Windows Update	Windows Update
 Windows accent colour	צבע ההדגשה של Windows
-Windows asks for your permission once	Windows מבקש את הרשאתך פעם אחת
 Windows asks once; Sec Island then restarts	Windows שואל פעם אחת; לאחר מכן Sec Island מופעל מחדש
 Windows behind don't show through; music colours still do	חלונות מאחור לא נראים דרכו; צבעי המוזיקה עדיין כן
 Windows blue	כחול של Windows
@@ -709,7 +705,6 @@ admin	מנהל
 min	דק'
 not on this PC yet	עדיין לא במחשב זה
 now	עכשיו
-permission wasn't given	ההרשאה לא ניתנה
 there is no app to update	אין יישום לעדכן
 under 1 min	פחות מדקה
 {} PDFs	{} קובצי PDF

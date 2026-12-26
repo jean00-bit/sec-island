@@ -213,7 +213,6 @@ Install	Installer
 Install and restart	Installer et redémarrer
 Install update	Installer la mise à jour
 Installed apps	Applications installées
-Installing. Windows asks for your permission for notifications…	Installation. Windows vous demande l'autorisation pour les notifications…
 Installing…	Installation…
 Into Word it needs Office or LibreOffice	Pour Word, Office ou LibreOffice est nécessaire
 Into another format	Vers un autre format
@@ -331,9 +330,7 @@ Nothing on this day	Rien ce jour-là
 Nothing playing	Aucune lecture
 Notification access is off	L'accès aux notifications est désactivé
 Notifications	Notifications
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	Notifications non configurées : {}. Vous pourrez le faire plus tard dans l'onglet Notifications.
 Notifications couldn't be set up: {}	Impossible de configurer les notifications : {}
-Notifications in the island	Notifications dans l'îlot
 Notifications need your permission	Les notifications nécessitent votre autorisation
 Notifications: not set up yet: see the Notifications tab	Notifications : pas encore configurées, voir l'onglet Notifications
 Notifications: set up	Notifications : configurées
@@ -412,7 +409,7 @@ Remote Desktop	Bureau à distance
 Remove	Supprimer
 Remove Sec Island	Supprimer Sec Island
 Remove Sec Island from this PC?	Supprimer Sec Island de ce PC ?
-Removing. Windows may ask for your permission…	Suppression. Windows peut vous demander l'autorisation…
+Removing…	Suppression…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Placez le pointeur sur l'îlot en haut de l'écran pour l'ouvrir. Il démarre avec Windows ; ce réglage et tous les autres sont dans ses Paramètres.
 Restart	Redémarrer
 Right	Droite
@@ -591,7 +588,6 @@ Windows	Windows
 Windows Security	Sécurité Windows
 Windows Update	Windows Update
 Windows accent colour	Couleur d'accentuation de Windows
-Windows asks for your permission once	Windows vous demande l'autorisation une seule fois
 Windows asks once; Sec Island then restarts	Windows demande une fois ; Sec Island redémarre ensuite
 Windows behind don't show through; music colours still do	Les fenêtres derrière ne transparaissent pas ; les couleurs de la musique, si
 Windows can't read that picture	Windows ne peut pas lire cette image
@@ -629,7 +625,6 @@ admin	admin
 min	min
 not on this PC yet	pas encore sur ce PC
 now	à l'instant
-permission wasn't given	autorisation refusée
 there is no app to update	aucune application à mettre à jour
 under 1 min	moins d'1 min
 {} PDFs	{} PDF

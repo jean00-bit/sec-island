@@ -213,7 +213,6 @@ Install	Installieren
 Install and restart	Installieren und neu starten
 Install update	Update installieren
 Installed apps	Installierte Apps
-Installing. Windows asks for your permission for notifications…	Installation läuft. Windows fragt nach Ihrer Erlaubnis für Benachrichtigungen…
 Installing…	Wird installiert…
 Into Word it needs Office or LibreOffice	Für Word ist Office oder LibreOffice nötig
 Into another format	In ein anderes Format
@@ -331,9 +330,7 @@ Nothing on this day	Nichts an diesem Tag
 Nothing playing	Keine Wiedergabe
 Notification access is off	Benachrichtigungszugriff ist aus
 Notifications	Benachrichtigungen
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	Benachrichtigungen sind nicht eingerichtet: {}. Das geht später im Tab „Benachrichtigungen“.
 Notifications couldn't be set up: {}	Benachrichtigungen konnten nicht eingerichtet werden: {}
-Notifications in the island	Benachrichtigungen in der Insel
 Notifications need your permission	Benachrichtigungen brauchen Ihre Erlaubnis
 Notifications: not set up yet: see the Notifications tab	Benachrichtigungen: noch nicht eingerichtet, siehe Tab „Benachrichtigungen“
 Notifications: set up	Benachrichtigungen: eingerichtet
@@ -412,7 +409,7 @@ Remote Desktop	Remotedesktop
 Remove	Entfernen
 Remove Sec Island	Sec Island entfernen
 Remove Sec Island from this PC?	Sec Island von diesem PC entfernen?
-Removing. Windows may ask for your permission…	Wird entfernt. Windows fragt evtl. nach Ihrer Erlaubnis…
+Removing…	Wird entfernt…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Halten Sie den Zeiger auf die Insel oben am Bildschirm, um sie zu öffnen. Sec Island startet mit Windows; das und alles andere finden Sie in den Einstellungen.
 Restart	Neu starten
 Right	Rechts
@@ -591,7 +588,6 @@ Windows	Windows
 Windows Security	Windows-Sicherheit
 Windows Update	Windows Update
 Windows accent colour	Windows-Akzentfarbe
-Windows asks for your permission once	Windows fragt einmal nach Ihrer Erlaubnis
 Windows asks once; Sec Island then restarts	Windows fragt einmal; dann startet Sec Island neu
 Windows behind don't show through; music colours still do	Fenster dahinter scheinen nicht durch, Musikfarben schon
 Windows can't read that picture	Windows kann dieses Bild nicht lesen
@@ -629,7 +625,6 @@ admin	Admin
 min	Min.
 not on this PC yet	noch nicht auf diesem PC
 now	jetzt
-permission wasn't given	keine Erlaubnis erteilt
 there is no app to update	keine App zum Aktualisieren
 under 1 min	unter 1 Min.
 {} PDFs	{} PDFs

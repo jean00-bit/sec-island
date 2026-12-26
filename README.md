@@ -61,7 +61,18 @@ Na aba Calendário, escreva o quê e quando. Enquanto você digita, o app mostra
 
 ## Instalar
 
-Não há instalador pronto: é preciso compilar. Você vai precisar do Windows 11, do [Rust](https://rustup.rs) e das ferramentas de C++ do Visual Studio.
+Baixe na página de [Releases](https://github.com/jean00-bit/sec-island/releases/latest) uma das opções:
+
+- **`Sec.Island-Setup.exe`**, o instalador: você escolhe a pasta, e ele cria o atalho no menu Iniciar e a entrada para desinstalar. Não pede administrador.
+- **`sec-island.exe`**, o programa avulso: coloque numa pasta sua e abra.
+
+O programa **não é assinado**, então o Windows pode mostrar um aviso na primeira vez. O SHA-256 de cada arquivo está na página da versão.
+
+As configurações ficam na pasta `data`, ao lado do programa. Ao desinstalar, elas só são apagadas se você pedir.
+
+### Compilar
+
+Você vai precisar do Windows 11, do [Rust](https://rustup.rs) e das ferramentas de C++ do Visual Studio.
 
 ```powershell
 git clone https://github.com/jean00-bit/sec-island
@@ -69,12 +80,11 @@ cd sec-island
 cargo build --release
 ```
 
-O programa é o `target\release\sec-island.exe`. Copie-o para uma pasta sua e abra. As configurações ficam na pasta `data`, ao lado dele.
+O programa é o `target\release\sec-island.exe`. Uma cópia dele com "setup" no nome é o instalador.
 
 ## Bom saber
 
-- O programa não é assinado, então o Windows pode mostrar um aviso na primeira vez.
-- Não há atualização automática.
+- Não há atualização automática: baixe a versão nova e instale na mesma pasta. As configurações continuam.
 - **Notificações não funcionam** nesta versão.
 - A lista de redes Wi-Fi só aparece com a Localização do Windows ligada.
 - Os anéis dependem dos arquivos que o app do Claude e o Codex gravam no computador. Se o formato deles mudar, os anéis podem sumir. O número do Claude muda mais ou menos a cada 15 minutos.

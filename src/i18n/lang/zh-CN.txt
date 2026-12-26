@@ -213,7 +213,6 @@ Install	安装
 Install and restart	安装并重启
 Install update	安装更新
 Installed apps	已安装的应用
-Installing. Windows asks for your permission for notifications…	正在安装。Windows 会请求通知权限…
 Installing…	正在安装…
 Into Word it needs Office or LibreOffice	转换为 Word 需要 Office 或 LibreOffice
 Into another format	转为其他格式
@@ -331,9 +330,7 @@ Nothing on this day	这一天没有日程
 Nothing playing	未在播放
 Notification access is off	通知访问权限已关闭
 Notifications	通知
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	通知未设置：{}。你可以稍后在“通知”标签页中设置。
 Notifications couldn't be set up: {}	无法设置通知：{}
-Notifications in the island	灵动岛中的通知
 Notifications need your permission	通知需要你的许可
 Notifications: not set up yet: see the Notifications tab	通知：尚未设置，请查看“通知”标签页
 Notifications: set up	通知：已设置
@@ -412,7 +409,7 @@ Remote Desktop	远程桌面
 Remove	卸载
 Remove Sec Island	卸载 Sec Island
 Remove Sec Island from this PC?	要从此电脑卸载 Sec Island 吗？
-Removing. Windows may ask for your permission…	正在卸载。Windows 可能会请求你的许可…
+Removing…	正在移除…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	将指针停在屏幕顶部的灵动岛上即可打开。它会随 Windows 启动；此项及其他所有选项都在其设置中。
 Restart	重启
 Right	右侧
@@ -591,7 +588,6 @@ Windows	Windows
 Windows Security	Windows 安全中心
 Windows Update	Windows 更新
 Windows accent colour	Windows 强调色
-Windows asks for your permission once	Windows 会请求一次你的许可
 Windows asks once; Sec Island then restarts	Windows 会询问一次，随后 Sec Island 将重启
 Windows behind don't show through; music colours still do	后方窗口不会透出；音乐颜色仍会显示
 Windows can't read that picture	Windows 无法读取该图片
@@ -629,7 +625,6 @@ admin	管理员
 min	分钟
 not on this PC yet	尚未下载到此电脑
 now	刚刚
-permission wasn't given	未获得许可
 there is no app to update	没有要更新的应用
 under 1 min	不到 1 分钟
 {} PDFs	{} 个 PDF

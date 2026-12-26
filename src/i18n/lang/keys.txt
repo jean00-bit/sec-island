@@ -233,7 +233,6 @@ Install
 Install and restart
 Install update
 Installed apps
-Installing. Windows asks for your permission for notifications…
 Installing…
 Into Word it needs Office or LibreOffice
 Into another format
@@ -375,9 +374,7 @@ Nothing to do
 Notification access is off
 Notifications
 Notifications are off in this build
-Notifications aren't set up: {}. You can do it later in the Notifications tab.
 Notifications couldn't be set up: {}
-Notifications in the island
 Notifications need your permission
 Notifications: not set up yet: see the Notifications tab
 Notifications: set up
@@ -464,7 +461,7 @@ Remote Desktop
 Remove
 Remove Sec Island
 Remove Sec Island from this PC?
-Removing. Windows may ask for your permission…
+Removing…
 Resets {}
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.
 Restart
@@ -696,7 +693,6 @@ Windows
 Windows Security
 Windows Update
 Windows accent colour
-Windows asks for your permission once
 Windows asks once; Sec Island then restarts
 Windows behind don't show through; music colours still do
 Windows blue
@@ -741,7 +737,6 @@ admin
 min
 not on this PC yet
 now
-permission wasn't given
 there is no app to update
 under 1 min
 {} PDFs

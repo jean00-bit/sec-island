@@ -23,7 +23,6 @@ use windows::Win32::UI::WindowsAndMessaging::{
 };
 use windows::core::{HSTRING, Interface, PCWSTR, Result, w};
 
-use super::identity::Outcome;
 use super::install;
 use crate::config::{Rgba, Theme};
 use crate::layout::RectF;
@@ -53,7 +52,7 @@ fn faint(a: u8) -> Rgba {
 
 #[derive(Clone, Debug, PartialEq)]
 pub enum Page {
-    Install { dir: PathBuf, notifications: bool },
+    Install { dir: PathBuf },
     Remove { dir: PathBuf, data: bool },
     /// What is being done.
     Busy(&'static str),
@@ -67,7 +66,7 @@ impl Page {
         if winver::build() < winver::OLDEST {
             return Page::Trouble(tr("Sec Island needs Windows 11, or Windows 10 version 2004 or later.").into());
         }
-        Page::Install { dir: install::default_dir(), notifications: true }
+        Page::Install { dir: install::default_dir() }
     }
 
     pub fn remove(dir: PathBuf) -> Page {
@@ -85,14 +84,10 @@ impl Page {
     }
 }
 
-fn installed_page(done: std::result::Result<Option<Outcome>, String>) -> Page {
+fn installed_page(done: std::result::Result<(), String>) -> Page {
     let how = tr("Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.");
-    let later = |why: &str| format!("{how}\n\n{}", trf("Notifications aren't set up: {}. You can do it later in the Notifications tab.", &[&why]));
-    let running = || tr("Sec Island is running").to_string();
     match done {
-        Ok(None | Some(Outcome::Done)) => Page::Done(running(), how.into()),
-        Ok(Some(Outcome::Declined)) => Page::Done(running(), later(tr("permission wasn't given"))),
-        Ok(Some(Outcome::Failed(e))) => Page::Done(running(), later(e.trim().trim_end_matches('.'))),
+        Ok(()) => Page::Done(tr("Sec Island is running").into(), how.into()),
         Err(e) => Page::Trouble(e),
     }
 }
@@ -306,7 +301,7 @@ impl Win {
     }
 
     fn set_folder(&mut self, to: PathBuf) {
-        if let Page::Install { dir, .. } = &mut self.page {
+        if let Page::Install { dir } = &mut self.page {
             *dir = to;
             self.redraw();
         }
@@ -314,7 +309,7 @@ impl Win {
 
     fn flip(&mut self) {
         match &mut self.page {
-            Page::Install { notifications: on, .. } | Page::Remove { data: on, .. } => *on = !*on,
+            Page::Remove { data: on, .. } => *on = !*on,
             _ => return,
         }
         self.redraw();
@@ -323,11 +318,8 @@ impl Win {
     /// The main button.
     fn go(&mut self) {
         match self.page.clone() {
-            Page::Install { dir, notifications } => {
-                let busy = if notifications { tr("Installing. Windows asks for your permission for notifications…") } else { tr("Installing…") };
-                self.work(busy, move || installed_page(install::install(&dir, notifications)));
-            }
-            Page::Remove { dir, data } => self.work(tr("Removing. Windows may ask for your permission…"), move || removed_page(install::uninstall(&dir, data), data)),
+            Page::Install { dir } => self.work(tr("Installing…"), move || installed_page(install::install(&dir))),
+            Page::Remove { dir, data } => self.work(tr("Removing…"), move || removed_page(install::uninstall(&dir, data), data)),
             Page::Busy(_) => {}
             Page::Done(..) | Page::Trouble(_) => self.close(),
         }
@@ -391,10 +383,8 @@ fn draw(p: &mut Painter, page: &Page, hits: &mut Vec<(RectF, Hit)>) {
     draw_head(p);
     let body = RectF { x: PAD, y: 100.0, w: W - 2.0 * PAD, h: H - 100.0 - 76.0 };
     match page {
-        Page::Install { dir, notifications } => {
+        Page::Install { dir } => {
             draw_folder(p, RectF { h: 64.0, ..body }, &dir.to_string_lossy(), hits);
-            let r = RectF { y: body.y + 72.0, h: 64.0, ..body };
-            draw_switch(p, r, tr("Notifications in the island"), tr("Windows asks for your permission once"), *notifications, hits);
             note(p, tr("It starts with Windows, for this account only."));
         }
         Page::Remove { dir, data } => {
@@ -490,15 +480,14 @@ mod tests {
     #[test]
     fn each_page_offers_what_can_be_done() {
         let dir = PathBuf::from(r"C:\Users\You\AppData\Local\Programs\Sec Island");
-        assert_eq!(hits("setup-install", &Page::Install { dir: dir.clone(), notifications: true }), [Hit::Folder, Hit::Switch, Hit::Main]);
+        assert_eq!(hits("setup-install", &Page::Install { dir: dir.clone() }), [Hit::Folder, Hit::Main], "nothing that needs an administrator");
         assert_eq!(hits("setup-remove", &Page::remove(dir)), [Hit::Switch, Hit::Main]);
         assert_eq!(hits("setup-busy", &Page::Busy("Installing…")), []);
-        assert_eq!(hits("setup-done", &installed_page(Ok(Some(Outcome::Declined)))), [Hit::Main]);
+        assert_eq!(hits("setup-done", &installed_page(Ok(()))), [Hit::Main]);
     }
 
     #[test]
-    fn the_app_runs_even_without_notifications() {
-        assert!(matches!(installed_page(Ok(Some(Outcome::Failed("no".into())))), Page::Done(_, t) if t.contains("no. You can do it later")));
+    fn a_failed_install_says_why() {
         assert!(matches!(installed_page(Err("full".into())), Page::Trouble(t) if t == "full"));
     }
 }

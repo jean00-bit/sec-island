@@ -213,7 +213,6 @@ Install	इंस्टॉल करें
 Install and restart	इंस्टॉल करें और पुनः प्रारंभ करें
 Install update	अपडेट इंस्टॉल करें
 Installed apps	इंस्टॉल किए गए ऐप्स
-Installing. Windows asks for your permission for notifications…	इंस्टॉल हो रहा है। Windows सूचनाओं के लिए आपकी अनुमति माँगेगा…
 Installing…	इंस्टॉल हो रहा है…
 Into Word it needs Office or LibreOffice	Word में बदलने के लिए Office या LibreOffice चाहिए
 Into another format	दूसरे फ़ॉर्मेट में
@@ -331,9 +330,7 @@ Nothing on this day	इस दिन कुछ नहीं
 Nothing playing	कुछ नहीं चल रहा
 Notification access is off	सूचना पहुँच बंद है
 Notifications	सूचनाएँ
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	सूचनाएँ सेट अप नहीं हैं: {}। आप इसे बाद में सूचनाएँ टैब में कर सकते हैं।
 Notifications couldn't be set up: {}	सूचनाएँ सेट अप नहीं की जा सकीं: {}
-Notifications in the island	आइलैंड में सूचनाएँ
 Notifications need your permission	सूचनाओं के लिए आपकी अनुमति चाहिए
 Notifications: not set up yet: see the Notifications tab	सूचनाएँ: अभी सेट अप नहीं: सूचनाएँ टैब देखें
 Notifications: set up	सूचनाएँ: सेट अप हैं
@@ -412,7 +409,7 @@ Remote Desktop	रिमोट डेस्कटॉप
 Remove	हटाएँ
 Remove Sec Island	Sec Island हटाएँ
 Remove Sec Island from this PC?	इस PC से Sec Island हटाएँ?
-Removing. Windows may ask for your permission…	हटाया जा रहा है। Windows आपकी अनुमति माँग सकता है…
+Removing…	हटाया जा रहा है…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	इसे खोलने के लिए स्क्रीन के ऊपर आइलैंड पर पॉइंटर रखें। यह Windows के साथ शुरू होता है; यह और बाकी सब इसकी सेटिंग्स में है।
 Restart	पुनः प्रारंभ करें
 Right	दाएँ
@@ -591,7 +588,6 @@ Windows	Windows
 Windows Security	Windows सुरक्षा
 Windows Update	Windows अपडेट
 Windows accent colour	Windows का एक्सेंट रंग
-Windows asks for your permission once	Windows एक बार आपकी अनुमति माँगता है
 Windows asks once; Sec Island then restarts	Windows एक बार पूछता है; फिर Sec Island पुनः प्रारंभ होता है
 Windows behind don't show through; music colours still do	पीछे की विंडो नहीं झलकतीं; संगीत के रंग फिर भी दिखते हैं
 Windows can't read that picture	Windows वह चित्र नहीं पढ़ सकता
@@ -629,7 +625,6 @@ admin	व्यवस्थापक
 min	मिनट
 not on this PC yet	अभी इस PC पर नहीं
 now	अभी
-permission wasn't given	अनुमति नहीं दी गई
 there is no app to update	अपडेट करने के लिए कोई ऐप नहीं
 under 1 min	1 मिनट से कम
 {} PDFs	{} PDF

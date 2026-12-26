@@ -248,7 +248,7 @@ There is **one exe with several jobs** (`src/setup/mod.rs`):
 | Started as | Does |
 |---|---|
 | a name containing "setup", no arguments | the install window |
-| `--install-to <dir>` | installs silently, without setting up notifications |
+| `--install-to <dir>` | installs silently |
 | `--update <dir>` | takes the place of the app in `<dir>` and starts it |
 | `--uninstall` | copies itself to the temp folder and continues there as `--uninstall-from <dir>` |
 | `--trust`, `--untrust` | as administrator: the certificate, nothing else |
@@ -257,6 +257,12 @@ There is **one exe with several jobs** (`src/setup/mod.rs`):
 
 Installing is per user: no administrator, an entry in `HKCU\...\Uninstall`, a
 Start menu shortcut, and the Run entry the app itself writes at its start.
+
+**In Sec Island** the program names no package (`build.rs` drops it), so setup
+writes itself unchanged, and installing, updating and removing never touch a
+package or certificate: those are PixelPerch's, which may be installed too.
+What follows is only reached by "Set up" in the Notifications tab, which
+`OWN_BUILD` hides.
 
 **Package identity** (`setup/identity.rs`). Reading notifications needs one. A
 small signed package (`package\pixelperch.msix`) with an "external location"

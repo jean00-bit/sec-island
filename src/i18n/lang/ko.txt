@@ -213,7 +213,6 @@ Install	설치
 Install and restart	설치 후 다시 시작
 Install update	업데이트 설치
 Installed apps	설치된 앱
-Installing. Windows asks for your permission for notifications…	설치 중입니다. Windows에서 알림 권한을 요청합니다…
 Installing…	설치 중…
 Into Word it needs Office or LibreOffice	Word로 변환하려면 Office 또는 LibreOffice가 필요합니다
 Into another format	다른 형식으로
@@ -331,9 +330,7 @@ Nothing on this day	이날 일정 없음
 Nothing playing	재생 중인 항목 없음
 Notification access is off	알림 액세스가 꺼져 있음
 Notifications	알림
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	알림이 설정되지 않았습니다: {}. 나중에 알림 탭에서 설정할 수 있습니다.
 Notifications couldn't be set up: {}	알림을 설정할 수 없습니다: {}
-Notifications in the island	아일랜드 알림
 Notifications need your permission	알림을 표시하려면 권한이 필요합니다
 Notifications: not set up yet: see the Notifications tab	알림: 아직 설정되지 않음: 알림 탭을 확인하세요
 Notifications: set up	알림: 설정됨
@@ -412,7 +409,7 @@ Remote Desktop	원격 데스크톱
 Remove	제거
 Remove Sec Island	Sec Island 제거
 Remove Sec Island from this PC?	이 PC에서 Sec Island를 제거할까요?
-Removing. Windows may ask for your permission…	제거 중입니다. Windows에서 권한을 요청할 수 있습니다…
+Removing…	제거하는 중…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	화면 위쪽의 아일랜드에 포인터를 올리면 열립니다. Windows와 함께 시작되며, 이 옵션을 비롯한 모든 항목은 설정에 있습니다.
 Restart	다시 시작
 Right	오른쪽
@@ -591,7 +588,6 @@ Windows	Windows
 Windows Security	Windows 보안
 Windows Update	Windows 업데이트
 Windows accent colour	Windows 강조 색
-Windows asks for your permission once	Windows에서 권한을 한 번 요청합니다
 Windows asks once; Sec Island then restarts	Windows에서 한 번 물은 후 Sec Island가 다시 시작됩니다
 Windows behind don't show through; music colours still do	뒤의 창은 비치지 않지만 음악 색상은 계속 표시됩니다
 Windows can't read that picture	Windows에서 이 사진을 읽을 수 없습니다
@@ -629,7 +625,6 @@ admin	관리자
 min	분
 not on this PC yet	아직 이 PC에 없음
 now	방금
-permission wasn't given	권한이 부여되지 않음
 there is no app to update	업데이트할 앱이 없음
 under 1 min	1분 미만
 {} PDFs	PDF {}개

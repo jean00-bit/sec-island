@@ -15,7 +15,7 @@ use windows::Win32::UI::Shell::{FOLDERID_LocalAppData, FOLDERID_Programs, IShell
 use windows::Win32::UI::WindowsAndMessaging::{FindWindowW, GetWindowThreadProcessId, PostMessageW};
 use windows::core::{GUID, HSTRING, Interface, PCWSTR, w};
 
-use super::identity::{self, Outcome};
+use super::identity;
 use crate::events::WM_APP_QUIT;
 use crate::log;
 use crate::window::overlay::CLASS_NAME;
@@ -144,11 +144,10 @@ pub fn tidy(dir: &Path) {
     });
 }
 
-/// This program, as the app or as a setup. Read and written, not copied: the
-/// mark of a download would go along.
-fn this_as(app: bool) -> Result<Vec<u8>, String> {
-    let bytes = std::env::current_exe().and_then(std::fs::read).map_err(|e| trf("This file can't be read: {}", &[&e]))?;
-    identity::belonging(&bytes, app)
+/// This program. Read and written, not copied: the mark of a download would go
+/// along. The same bytes as app and as setup: it names no package (build.rs).
+fn this_program() -> Result<Vec<u8>, String> {
+    std::env::current_exe().and_then(std::fs::read).map_err(|e| trf("This file can't be read: {}", &[&e]))
 }
 
 /// Makes the program at `exe` the app if it is still named a setup, as the
@@ -166,8 +165,8 @@ pub fn become_app(exe: &Path) -> Result<bool, String> {
     Ok(true)
 }
 
-pub fn install(dir: &Path, notifications: bool) -> Result<Option<Outcome>, String> {
-    let program = this_as(true)?;
+pub fn install(dir: &Path) -> Result<(), String> {
+    let program = this_program()?;
     let unfit = |e: io::Error| trf("It couldn't be put in that folder: {}", &[&e]);
     stage(&program, dir).map_err(unfit)?;
     quit_running()?;
@@ -184,9 +183,7 @@ pub fn install(dir: &Path, notifications: bool) -> Result<Option<Outcome>, Strin
     if let Err(e) = shortcut(dir) {
         log::debug(&format!("setup: no shortcut: {e}"));
     }
-    let known = notifications.then(|| identity::register(dir, true));
-    start(dir)?;
-    Ok(known)
+    start(dir)
 }
 
 /// Takes the place of the app in `dir` and starts it. If that can't be done,
@@ -195,7 +192,7 @@ pub fn update(dir: &Path) -> Result<(), String> {
     if !dir.join(EXE).is_file() {
         return Err(tr("there is no app to update").into());
     }
-    let done = this_as(true).and_then(|program| {
+    let done = this_program().and_then(|program| {
         stage(&program, dir).map_err(|e| e.to_string())?;
         quit_running()?;
         swap(dir).map_err(|e| e.to_string())?;
@@ -203,7 +200,6 @@ pub fn update(dir: &Path) -> Result<(), String> {
         if installed().is_some_and(|d| d == dir) {
             let _ = list(dir, program.len()).inspect_err(|e| log::debug(&format!("setup: {e}")));
         }
-        identity::refresh(dir);
         Ok(())
     });
     start(dir)?;
@@ -270,7 +266,7 @@ pub fn leave_and_uninstall() -> Result<(), String> {
     let exe = std::env::current_exe().map_err(|e| e.to_string())?;
     let dir = exe.parent().ok_or("no folder")?;
     let copy = std::env::temp_dir().join("Sec Island-Uninstall.exe");
-    std::fs::write(&copy, this_as(false)?).map_err(|e| e.to_string())?;
+    std::fs::write(&copy, this_program()?).map_err(|e| e.to_string())?;
     start_setup(&copy, super::UNINSTALL_FROM, dir)
 }
 
@@ -291,7 +287,7 @@ pub fn uninstall(dir: &Path, data: bool) -> Result<(), String> {
         let _ = start(dir);
         return Err(trf("Sec Island is still in use: {}", &[&e]));
     }
-    identity::unregister();
+    // The package and certificate in identity.rs are PixelPerch's: left alone.
     if let Err(e) = crate::autostart::remove() {
         log::debug(&format!("setup: {e}"));
     }
@@ -346,6 +342,13 @@ mod tests {
 
     fn put(program: &[u8], dir: &Path) -> io::Result<()> {
         stage(program, dir).and_then(|_| swap(dir))
+    }
+
+    /// It carries no package's name (build.rs), so nothing may be looked for in it.
+    #[test]
+    fn the_program_is_installed_as_it_is() {
+        let itself = std::fs::read(std::env::current_exe().unwrap()).unwrap();
+        assert!(this_program().is_ok_and(|p| p == itself));
     }
 
     #[test]

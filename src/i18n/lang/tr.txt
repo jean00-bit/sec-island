@@ -221,7 +221,6 @@ Install	Yükle
 Install and restart	Yükle ve yeniden başlat
 Install update	Güncellemeyi yükle
 Installed apps	Yüklü uygulamalar
-Installing. Windows asks for your permission for notifications…	Yükleniyor. Windows bildirimler için izninizi istiyor…
 Installing…	Yükleniyor…
 Into Word it needs Office or LibreOffice	Word'e dönüştürmek için Office veya LibreOffice gerekir
 Into another format	Başka bir biçime
@@ -349,9 +348,7 @@ Nothing on this day	Bu günde bir şey yok
 Nothing playing	Çalan bir şey yok
 Notification access is off	Bildirim erişimi kapalı
 Notifications	Bildirimler
-Notifications aren't set up: {}. You can do it later in the Notifications tab.	Bildirimler ayarlanmadı: {}. Bunu daha sonra Bildirimler sekmesinde yapabilirsiniz.
 Notifications couldn't be set up: {}	Bildirimler ayarlanamadı: {}
-Notifications in the island	Adada bildirimler
 Notifications need your permission	Bildirimler için izniniz gerekiyor
 Notifications: not set up yet: see the Notifications tab	Bildirimler: henüz ayarlanmadı: Bildirimler sekmesine bakın
 Notifications: set up	Bildirimler: ayarlandı
@@ -432,7 +429,7 @@ Remote Desktop	Uzak Masaüstü
 Remove	Kaldır
 Remove Sec Island	Sec Island'ü kaldır
 Remove Sec Island from this PC?	Sec Island bu bilgisayardan kaldırılsın mı?
-Removing. Windows may ask for your permission…	Kaldırılıyor. Windows izninizi isteyebilir…
+Removing…	Kaldırılıyor…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Açmak için işaretçiyi ekranın üstündeki adanın üzerinde bekletin. Windows ile başlar; bu ve diğer her şey Ayarlar'dadır.
 Restart	Yeniden başlat
 Right	Sağ
@@ -626,7 +623,6 @@ Windows	Windows
 Windows Security	Windows Güvenliği
 Windows Update	Windows Update
 Windows accent colour	Windows vurgu rengi
-Windows asks for your permission once	Windows izninizi bir kez ister
 Windows asks once; Sec Island then restarts	Windows bir kez sorar; ardından Sec Island yeniden başlar
 Windows behind don't show through; music colours still do	Arkadaki pencereler görünmez; müzik renkleri yine görünür
 Windows blue	Windows mavisi
@@ -669,7 +665,6 @@ admin	yönetici
 min	dk
 not on this PC yet	henüz bu bilgisayarda değil
 now	şimdi
-permission wasn't given	izin verilmedi
 there is no app to update	güncellenecek uygulama yok
 under 1 min	1 dk'dan az
 {} PDFs	{} PDF
